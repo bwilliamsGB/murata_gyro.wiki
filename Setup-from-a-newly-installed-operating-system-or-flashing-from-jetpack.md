@@ -6,7 +6,9 @@ Open a terminal and install git, vim and allow for ssh access:
 
 Pull down the git repository for pro-mini-murata:
 
-     git clone git@github.com:bwilliamsGB/murata_gyro.git
+     from a browser go to https://github.com/bwilliamsGB/murata_gyro
+     click on 'clone or download' and click download zip
+     from a terminal move the zip file to where you want it and simply unzip filename
 
 Change to the correct branch:
 
