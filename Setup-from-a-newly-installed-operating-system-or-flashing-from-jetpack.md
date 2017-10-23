@@ -8,4 +8,12 @@ Pull down the git repository for pro-mini-murata:
 
      git clone git@github.com:bwilliamsGB/murata_gyro.git
 
+Change to the correct branch:
 
+     git checkout three_gyros_pro_mini
+
+Build and upload the code using the ino commands:
+
+     ino clean && ino build
+     ino upload && ino serial
+     
