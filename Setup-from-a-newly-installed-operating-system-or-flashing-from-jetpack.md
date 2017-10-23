@@ -12,6 +12,7 @@ Change to the correct branch:
 
      git checkout three_gyros_pro_mini
 
+Connect a pro-mini arduino wired with the murata gyro sensor.
 Build and upload the code using the ino commands:
 
      ino clean && ino build
