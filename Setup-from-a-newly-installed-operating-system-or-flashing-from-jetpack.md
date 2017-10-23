@@ -18,8 +18,10 @@ Install pip and ino (the arduino tool):
 
 Install Arduino:
 
-     Download the latest from: https://www.arduino.cc/en/Main/Donate
-     extract it, change directories and run the install script.
+     sudo gedit /etc/apt/sources.list
+     add this to the top:  deb http://ftp.de.debian.org/debian sid main 
+     sudo apt-get update
+     sudo apt-get install arduino
 
 Connect a pro-mini arduino wired with the murata gyro sensor.
 Build and upload the code using the ino commands:
