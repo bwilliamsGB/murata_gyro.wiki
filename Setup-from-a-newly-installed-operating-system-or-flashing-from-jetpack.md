@@ -6,12 +6,9 @@ Open a terminal and install git, vim and allow for ssh access:
 Pull down the git repository for pro-mini-murata:
 
      from a browser go to https://github.com/bwilliamsGB/murata_gyro
+     on git hub click on the three_gyros_pro_mini branch
      click on 'clone or download' and click download zip
      from a terminal move the zip file to where you want it and simply unzip filename
-
-Change to the correct branch:
-
-     git checkout three_gyros_pro_mini
 
 Install pip and ino (the arduino tool):
 
