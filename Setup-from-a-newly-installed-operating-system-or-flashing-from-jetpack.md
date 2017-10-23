@@ -13,6 +13,7 @@ Change to the correct branch:
      git checkout three_gyros_pro_mini
 
 Install pip:
+
      sudo apt-get install python-setuptools python-dev build-essential 
      sudo easy_install pip
 
