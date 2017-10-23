@@ -12,6 +12,10 @@ Change to the correct branch:
 
      git checkout three_gyros_pro_mini
 
+Install pip:
+     sudo apt-get install python-setuptools python-dev build-essential 
+     sudo easy_install pip
+
 Connect a pro-mini arduino wired with the murata gyro sensor.
 Build and upload the code using the ino commands:
 
